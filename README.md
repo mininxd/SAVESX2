@@ -15,6 +15,9 @@
   <img src="https://img.shields.io/badge/Min_SDK-26_(Android_8.0+)-brightgreen" alt="Min SDK 26" />
   <img src="https://img.shields.io/badge/Target_SDK-34_(Android_14)-blue" alt="Target SDK 34" />
   <img src="https://img.shields.io/badge/License-GPL--3.0-orange" alt="License GPL-3.0" />
+<a href="https://hub.xerj.org/contributors/mininxd">
+    <img src="https://hub.xerj.org/contributors/mininxd/badge.svg" alt="XERJ Corpus Hub contributor" />
+  </a>
 </p>
 
 ---
